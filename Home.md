@@ -1,0 +1,1 @@
+Welcome to the MAsk wiki! Trataremos de explicar las características del programa con el mayor detalle posible, de una manera fácil. Puedes empezar leyendo las páginas enlazadas en la barra lateral de la derecha.
